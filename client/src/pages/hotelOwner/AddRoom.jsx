@@ -43,7 +43,7 @@ const AddRoom = () => {
             Object.keys(images).forEach((key) => {
                 images[key] && formData.append('images', images[key])
             })
-
+//api call
             const { data } = await axios.post('/api/rooms/', formData, { headers: { Authorization: `Bearer ${await getToken()}` } })
 
             if (data.success) {

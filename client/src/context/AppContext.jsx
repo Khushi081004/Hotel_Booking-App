@@ -36,7 +36,7 @@ export const AppProvider = ({ children }) => {
                 setIsOwner(data.role === "hotelOwner");
                 setSearchedCities(data.recentSearchedCities)
             } else {
-                // Retry Fetching User Details after 5 seconds
+                // Retry Fetching User Details after 2 seconds
                 // Useful when user creates account using email & password
                 setTimeout(() => {
                     fetchUser();
